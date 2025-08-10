@@ -38,7 +38,8 @@ Use pivot table filters to analyze data by month, year, or category.
 Export the dashboard to PDF for sharing or presentation.
 
 Sample Screenshot:
-![Dashboard Preview](screenshots/dashboard.png)
+![Dashboard Preview](SCREENSHOTS/DASHBOARD.PNG)
+
 
 
 
